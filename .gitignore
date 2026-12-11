@@ -5,6 +5,9 @@ reports/*.html
 reports/*.xlsx
 logs/*.log
 artifacts/screenshots/*.png
+!reports/*.csv
+!reports/*.html
+!logs/*.log
 !reports/.gitkeep
 !logs/.gitkeep
 !artifacts/screenshots/.gitkeep
