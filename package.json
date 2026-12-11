@@ -1,0 +1,13 @@
+{
+  "name": "hamropatro-radio-audit",
+  "version": "1.0.0",
+  "description": "Playwright QA audit that verifies actual audio playback for every radio station in the 'All' section of https://www.hamropatro.com/en/radio",
+  "main": "src/radio-audit.js",
+  "type": "commonjs",
+  "scripts": {
+    "test:radio": "node src/radio-audit.js"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+reports/*.json
+reports/*.csv
+reports/*.html
+reports/*.xlsx
+logs/*.log
+artifacts/screenshots/*.png
+!reports/.gitkeep
+!logs/.gitkeep
+!artifacts/screenshots/.gitkeep
